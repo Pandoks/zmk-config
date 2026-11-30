@@ -87,14 +87,14 @@
 
     layer_reset { // layer 3
 // ----------------------------------------------------------------------------------------
-// | RST  |     |     |     |     |     |   |     |     |     |     |     | RST  |
 // |      |     |     |     |     |     |   |     |     |     |     |     |      |
 // |      |     |     |     |     |     |   |     |     |     |     |     |      |
+// |      |     | RST |     |     |     |   |     |     |     |     |     | RST  |
 //                    |     |     |     |   |     |     |     |
       bindings = <
-&sys_reset &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &sys_reset
-&trans     &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
-&trans     &trans &trans &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans     &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &trans     &trans &trans &trans   &trans &trans &trans &trans &trans &trans
+&trans &trans &sys_reset &trans &trans &trans   &trans &trans &trans &trans &trans &sys_reset
                          &trans &trans &trans   &trans &trans &trans
       >;
     };
