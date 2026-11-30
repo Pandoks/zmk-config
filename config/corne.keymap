@@ -30,7 +30,7 @@
 
   conditional_layers {
     compatible = "zmk,conditional-layers";
-    reset_layer {
+    hidden_layer {
       if-layers = <1 2>;
       then-layer = <3>;
     };
@@ -85,7 +85,7 @@
       >;
     };
 
-    layer_reset { // layer 3
+    layer_hidden { // layer 3
 // ----------------------------------------------------------------------------------------
 // |      |     |     |     |     |     |   | RST |     |     |     |     |      |
 // |      |     |     |     |     |     |   |     |     |     |     |     |      |
